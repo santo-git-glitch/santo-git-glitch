@@ -24,10 +24,7 @@ Full-stack web developer & Linux automation enthusiast building lightweight web 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-#### 📊 GitHub Activity & Telemetry
+#### 📊 GitHub Activity, Stats & Top Languages
+![GitHub Stats & Top Languages](stats.svg)
+
 ![Telemetry HUD](telemetry.svg)
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=santo-git-glitch&theme=tokyonight&no-frame=true&row=1&column=6)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=santo-git-glitch&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=santo-git-glitch&layout=compact&theme=tokyonight&hide_border=true)
